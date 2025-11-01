@@ -21,7 +21,3 @@ The current version simulates a **3-body gravitational system** with the followi
 
 ### Physics Model
 The simulation uses Newton's law of universal gravitation $F = \frac{Gm_{1}m_{2}}{r^2} \cdot \hat{r}$:
-
-```python
-F = G * m1 * m2 / r^2 * r_hat
-```
